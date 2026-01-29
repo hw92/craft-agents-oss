@@ -2,6 +2,10 @@
 
 This document captures the challenges encountered while building a CLI for Craft Agents and the lessons learned about the Claude Agent SDK's architecture.
 
+[TOC]
+
+
+
 ## Objective
 
 Build a simple CLI that uses the same `HeadlessRunner` from `@craft-agent/shared/headless` to interact with Claude, enabling command-line usage of Craft Agents.
